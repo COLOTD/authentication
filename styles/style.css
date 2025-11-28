@@ -1,0 +1,91 @@
+* {
+    font-family: poppins;
+    box-sizing: border-box;
+}
+*::before, *::after {
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Poppins;
+background-color: #080710 ;
+}
+.container {
+margin-left: auto;
+margin-right: auto;
+background-color: rgba(255, 255, 255, 0.13);
+border: 2px solid rgba(255, 255, 255, 0.13);
+border-radius: 10px;
+border-width: 2px;
+width: 400px;
+padding: 50px 35px 35px ;
+height: auto;
+display: flex;
+justify-content: center;
+align-items: center;
+align-content: center;
+backdrop-filter: blur(10px);
+-webkit-backdrop-filter: blur(10px);
+
+}
+.form{
+    width: 100%;
+}
+
+.title {
+font-size: 32px;
+color: antiquewhite;
+margin-top: 4px;
+}
+.label {
+    font-size: 16px;
+    color: aliceblue;
+}
+.input {
+font-size: 14px;
+font-weight: 300;
+padding: 0px 10px;
+height: 50px;
+border-radius: 5px;
+background-color: rgba(255, 255, 255, 0.07) ;
+width: 100%;
+margin-top: 15px;
+margin-bottom: 18px;
+}
+
+.button {
+font-size: 18px;
+padding: 15px 0px;
+margin-right: auto;
+margin-left: auto;
+width: 100%;
+margin-top: 15px;
+margin-bottom: 15px;
+}
+.circels{
+display: flex;
+
+}
+#circle1 {
+    width: 200px;
+    height: 200px;  
+    border-radius: 100%;
+    background-color: blue;
+    margin-left: 10%;
+    margin-bottom: -15%;
+    display: block;
+
+}
+#circle2 {
+     width: 200px;
+    height: 200px;
+    background-image: linear-gradient(to bottom right, #FF3D00, #FB8C00);
+    border-radius: 100%;
+    margin-left: 65%;
+    margin-top: -15%;
+    display: block;
+    
+
+}
+
